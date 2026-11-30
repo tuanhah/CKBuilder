@@ -1,10 +1,35 @@
 # Dependencies & Build Outputs
 **/node_modules/
 **/dist/
+**/build/
+**/.next/
 **/.parcel-cache/
+**/target/
+*.tsbuildinfo
 
-# Logs & Environment
+# Logs, Backups & Temp
 *.log
-.DS_Store
+npm-debug.log*
+pnpm-debug.log*
+*.bak
+*.tmp
+
+# Environment & Secrets
 .env
 .env.*
+!.env.example
+*.key
+*.pem
+
+# Local Fiber / CKB Node Binaries, Databases & Keys
+week-03/01_fiber_setup/1/
+week-03/01_fiber_setup/$HOME/
+**/.fiber-network/
+**/.fiber-*/
+*.exe
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/

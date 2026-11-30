@@ -26,3 +26,15 @@ Repository tracking my learning progress and development logs for the **[Communi
 * **Exercise 05:** [First CKB dApp — CKB Transaction Explorer](./week-02/05_first_dapp/)
 * **Exercise 06:** [Testnet Verification — CLI Script & Live Cell Check](./week-02/06_testnet_verification/)
 * **Evidence:** Source code & 17 verification screenshots organised across [`week-02/`](./week-02/)
+
+---
+
+### 📙 [Week 3 Learning Report](./week-03/report_week_03.md) *(28 November 2026)*
+* **Environment:** Windows, Antigravity, Fiber Network (`0.10.1`), `ckb-cli`, React, Vite, Express, CKB Testnet
+* **Exercise 01:** [Fiber Network Setup](./week-03/01_fiber_setup/)
+* **Exercise 02:** [Channel Management](./week-03/02_channel_management/)
+* **Exercise 03:** [Invoice and Payment](./week-03/03_invoice_payment/)
+* **Exercise 04:** [Payment Testing](./week-03/04_payment_testing/)
+* **Exercise 05:** [Channel Closing](./week-03/05_channel_closing/)
+* **Exercise 06:** [Fiber Payment Playground](./week-03/06_fiber_payment_playground/)
+* **Evidence:** Playground source code & 44 verification screenshots organised across [`week-03/`](./week-03/)
