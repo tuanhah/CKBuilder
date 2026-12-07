@@ -1,0 +1,83 @@
+{
+  "network": "CKB Testnet",
+  "explorerBaseUrl": "https://pudge.explorer.nervos.org",
+  "status": "recorded",
+  "counterArgs": "0x5a465398bc21c9363c041fd651d6bbd6",
+  "deploymentTxHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7",
+  "transactions": [
+    {
+      "operation": "deploy",
+      "previousValue": null,
+      "newValue": null,
+      "txHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7",
+      "status": "committed",
+      "timestamp": "2026-12-06T20:07:44.766Z",
+      "consumedOutPoint": null,
+      "createdOutPoint": {
+        "txHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7",
+        "index": "0x0"
+      }
+    },
+    {
+      "operation": "initialize",
+      "previousValue": null,
+      "newValue": "0",
+      "txHash": "0x848c5f07c5ec46b479a588582364305c1db42dc99adfd00ea2ce3be8d8a7de65",
+      "status": "committed",
+      "timestamp": "2026-12-06T20:08:31.364Z",
+      "consumedOutPoint": null,
+      "createdOutPoint": {
+        "txHash": "0x848c5f07c5ec46b479a588582364305c1db42dc99adfd00ea2ce3be8d8a7de65",
+        "index": "0x0"
+      }
+    },
+    {
+      "operation": "increment",
+      "previousValue": "0",
+      "newValue": "1",
+      "txHash": "0x6211ae1db885ad9e3c3fe9c2a740a0e6c0deb5939c45ceec20aecee9da191497",
+      "status": "committed",
+      "timestamp": "2026-12-06T20:09:20.257Z",
+      "consumedOutPoint": {
+        "txHash": "0x848c5f07c5ec46b479a588582364305c1db42dc99adfd00ea2ce3be8d8a7de65",
+        "index": "0x0"
+      },
+      "createdOutPoint": {
+        "txHash": "0x6211ae1db885ad9e3c3fe9c2a740a0e6c0deb5939c45ceec20aecee9da191497",
+        "index": "0x0"
+      }
+    },
+    {
+      "operation": "increment",
+      "previousValue": "1",
+      "newValue": "2",
+      "txHash": "0xace31d159ee8939afcad0e7d4d196a932de58c20388e7b51cde0e35e82f71163",
+      "status": "committed",
+      "timestamp": "2026-12-06T20:10:07.965Z",
+      "consumedOutPoint": {
+        "txHash": "0x6211ae1db885ad9e3c3fe9c2a740a0e6c0deb5939c45ceec20aecee9da191497",
+        "index": "0x0"
+      },
+      "createdOutPoint": {
+        "txHash": "0xace31d159ee8939afcad0e7d4d196a932de58c20388e7b51cde0e35e82f71163",
+        "index": "0x0"
+      }
+    },
+    {
+      "operation": "increment",
+      "previousValue": "2",
+      "newValue": "3",
+      "txHash": "0x7fc01f871a754d6e3bb41ccf462761d7ab5e4eaa51f79ab3ebe4007c8cdcf786",
+      "status": "committed",
+      "timestamp": "2026-12-06T20:10:46.386Z",
+      "consumedOutPoint": {
+        "txHash": "0xace31d159ee8939afcad0e7d4d196a932de58c20388e7b51cde0e35e82f71163",
+        "index": "0x0"
+      },
+      "createdOutPoint": {
+        "txHash": "0x7fc01f871a754d6e3bb41ccf462761d7ab5e4eaa51f79ab3ebe4007c8cdcf786",
+        "index": "0x0"
+      }
+    }
+  ]
+}

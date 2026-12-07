@@ -1,0 +1,7 @@
+[package]
+name = "counter-playground-tests"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+ckb-testtool = "1.1.1"

@@ -1,0 +1,29 @@
+{
+  "network": "CKB Testnet",
+  "rpcUrl": "https://testnet.ckb.dev/",
+  "explorerBaseUrl": "https://pudge.explorer.nervos.org",
+  "contractName": "counter-type",
+  "contractVariant": "counter-type-opt (debug-assertions = false)",
+  "deploymentStatus": "committed",
+  "txHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7",
+  "outputIndex": 0,
+  "outPoint": {
+    "txHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7",
+    "index": "0x0"
+  },
+  "codeHash": "0x65f75fb7601668cbb9df57084c8c4ce14893d9a02f36c1564da985c32821c546",
+  "hashType": "data2",
+  "cellDep": {
+    "outPoint": {
+      "txHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7",
+      "index": "0x0"
+    },
+    "depType": "code"
+  },
+  "binarySizeBytes": 8560,
+  "binarySha256": "E29EC4F0FA25CC6E8FED6FF1ACFEAED99221D840427CE0097E9A08652C4A18CD",
+  "occupiedCapacityShannons": "862100000000",
+  "occupiedCapacityCkb": "8621",
+  "deployerAddress": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqgzpexytxe6t2pyzuut4qz07cl4es8hyqq3np2yp",
+  "deployedAt": "2026-12-06T20:07:44.766Z"
+}

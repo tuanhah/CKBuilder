@@ -112,7 +112,7 @@ My first `get_invoice` call failed with an invalid-parameters error because I pa
 Using the same channel (starting at `395 CKB` for Alice and `5 CKB` for Bob), I ran seven test cases covering normal payments, reverse payments, and expected failures.
 
 | Test Case | Observed Result |
-| :--- | :--- |
+| :--- | :--- |L
 | **TC01 — Initial balance** | Alice 395 CKB, Bob 5 CKB |
 | **TC02 — Alice sends 10 CKB** | `Success`; fee 0 CKB |
 | **TC03 — Bob sends 3 CKB** | `Success`; fee 0 CKB |

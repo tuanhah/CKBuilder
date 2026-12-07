@@ -6,6 +6,7 @@
 **/.parcel-cache/
 **/target/
 *.tsbuildinfo
+week-04/06_counter_playground/frontend/public/counter-type.bin
 
 # Logs, Backups & Temp
 *.log
@@ -33,3 +34,11 @@ week-03/01_fiber_setup/$HOME/
 Thumbs.db
 desktop.ini
 .idea/
+
+# Unrelated / Heavy Media & Archive Files
+eoncloud-christmas-video/
+*.wav
+*.mp4
+*.mov
+*.zip
+*.7z

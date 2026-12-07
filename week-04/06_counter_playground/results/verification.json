@@ -1,0 +1,54 @@
+{
+  "exercise": "Week 04 - Exercise 06: On-chain Counter Playground on CKB Testnet",
+  "verifiedAt": "2026-12-07T03:18:00+07:00",
+  "contract": {
+    "name": "counter-type",
+    "variant": "counter-type-opt (debug-assertions = false)",
+    "binarySizeBytes": 8560,
+    "elfFormat": "ELF64 RISC-V (class=2, machine=243)",
+    "sha256": "E29EC4F0FA25CC6E8FED6FF1ACFEAED99221D840427CE0097E9A08652C4A18CD",
+    "ckbCodeHash": "0x65f75fb7601668cbb9df57084c8c4ce14893d9a02f36c1564da985c32821c546",
+    "hashType": "data2",
+    "deployedOutPoint": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7:0x0",
+    "codeCellStatus": "live",
+    "codeCellCapacityCkb": "8621"
+  },
+  "localRegressionTests": {
+    "tool": "ckb-testtool 1.1.1",
+    "scope": "local_ckb_vm_verification",
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "invalidTransactionTests": "7/7 PASS",
+    "cases": [
+      { "id": "REG01", "name": "valid_initialization_zero", "expectedExit": 0, "txCycles": 7673, "status": "PASS" },
+      { "id": "REG02", "name": "valid_increment_0_to_1", "expectedExit": 0, "txCycles": 9447, "status": "PASS" },
+      { "id": "REG03", "name": "valid_boundary_max_minus_1_to_max", "expectedExit": 0, "txCycles": 9447, "status": "PASS" },
+      { "id": "INV01", "name": "invalid_initialization_non_zero", "expectedExit": 7, "failingScript": "Outputs[0].Type", "status": "PASS" },
+      { "id": "INV02", "name": "invalid_increment_by_2", "expectedExit": 6, "failingScript": "Inputs[0].Type", "status": "PASS" },
+      { "id": "INV03", "name": "counter_decrement", "expectedExit": 6, "failingScript": "Inputs[0].Type", "status": "PASS" },
+      { "id": "INV04", "name": "unchanged_counter", "expectedExit": 6, "failingScript": "Inputs[0].Type", "status": "PASS" },
+      { "id": "INV05", "name": "invalid_data_length", "expectedExit": 5, "failingScript": "Outputs[0].Type", "status": "PASS" },
+      { "id": "INV06", "name": "counter_destruction", "expectedExit": 8, "failingScript": "Inputs[0].Type", "status": "PASS" },
+      { "id": "INV07", "name": "arithmetic_overflow", "expectedExit": 10, "failingScript": "Inputs[0].Type", "status": "PASS" }
+    ]
+  },
+  "testnetWorkflow": {
+    "network": "CKB Testnet",
+    "rpcUrl": "https://testnet.ckb.dev/",
+    "status": "PASS",
+    "deployerAddress": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqgzpexytxe6t2pyzuut4qz07cl4es8hyqq3np2yp",
+    "counterArgs": "0x5a465398bc21c9363c041fd651d6bbd6",
+    "transactions": {
+      "deploy": { "txHash": "0x364d97a488fe2fa24698c8301dc7943f5f55116b7f0030725d190970bb2299e7", "status": "committed", "cellStatus": "live" },
+      "initialize_0": { "txHash": "0x848c5f07c5ec46b479a588582364305c1db42dc99adfd00ea2ce3be8d8a7de65", "status": "committed", "cellStatus": "consumed" },
+      "increment_0_to_1": { "txHash": "0x6211ae1db885ad9e3c3fe9c2a740a0e6c0deb5939c45ceec20aecee9da191497", "status": "committed", "cellStatus": "consumed" },
+      "increment_1_to_2": { "txHash": "0xace31d159ee8939afcad0e7d4d196a932de58c20388e7b51cde0e35e82f71163", "status": "committed", "cellStatus": "consumed" },
+      "increment_2_to_3": { "txHash": "0x7fc01f871a754d6e3bb41ccf462761d7ab5e4eaa51f79ab3ebe4007c8cdcf786", "status": "committed", "cellStatus": "live" }
+    },
+    "latestCounterValue": 3,
+    "latestCounterCellOutPoint": "0x7fc01f871a754d6e3bb41ccf462761d7ab5e4eaa51f79ab3ebe4007c8cdcf786:0x0",
+    "latestCounterCellCapacityCkb": "118",
+    "previousCounterCellsConsumed": true
+  }
+}

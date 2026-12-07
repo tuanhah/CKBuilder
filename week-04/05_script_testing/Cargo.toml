@@ -1,0 +1,10 @@
+[package]
+name = "script-testing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[dev-dependencies]
+blake2b-ref = "0.3.1"
+ckb-testtool = "1.1.1"

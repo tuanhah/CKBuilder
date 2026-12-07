@@ -1,0 +1,70 @@
+{
+  "exercise": "Week 04 - Exercise 05: Script Testing, Integration Testing & Cycle Analysis",
+  "environment": {
+    "os": "Windows",
+    "rust_version": "1.100.0",
+    "cargo_version": "1.100.0",
+    "ckb_testtool_version": "1.1.1",
+    "ckb_debugger_version": "1.1.1",
+    "contract_target": "riscv64imac-unknown-none-elf",
+    "host_target": "x86_64-pc-windows-msvc"
+  },
+  "summary": {
+    "total_tests": 20,
+    "passed": 20,
+    "failed": 0,
+    "suites": {
+      "hash_lock_tests": { "passed": 7, "failed": 0 },
+      "counter_type_tests": { "passed": 10, "failed": 0 },
+      "integration_tests": { "passed": 3, "failed": 0 }
+    }
+  },
+  "contracts": [
+    {
+      "name": "hash-lock",
+      "variant": "baseline",
+      "size_bytes": 50048,
+      "size_kib": 48.88,
+      "sha256": "C094DBA803C143CF8183CEBA554CB8C797D7FA34F391C09A010AEDECD2DD4A44",
+      "identical_to_previous_exercise": "Exercise 03"
+    },
+    {
+      "name": "counter-type",
+      "variant": "baseline",
+      "size_bytes": 25336,
+      "size_kib": 24.74,
+      "sha256": "08EDA16192A521C43DAF8C3B9EA1463E36E4B5F67885DE7ADDCB27CC961CB692",
+      "identical_to_previous_exercise": "Exercise 04"
+    },
+    {
+      "name": "counter-type-opt",
+      "variant": "optimized (debug-assertions = false)",
+      "size_bytes": 8560,
+      "size_kib": 8.36,
+      "sha256": "E29EC4F0FA25CC6E8FED6FF1ACFEAED99221D840427CE0097E9A08652C4A18CD",
+      "size_reduction_percent": 66.21
+    }
+  ],
+  "tests": [
+    { "id": "TC01", "suite": "hash_lock_tests", "name": "tc01_hash_lock_valid_preimage", "type": "positive", "expected_exit": 0, "actual_exit": 0, "failing_script": null, "ckb_testtool_tx_cycles": 95866, "ckb_debugger_script_cycles": 95866, "status": "PASS" },
+    { "id": "TC02", "suite": "hash_lock_tests", "name": "tc02_hash_lock_invalid_preimage", "type": "negative", "expected_exit": 9, "actual_exit": 9, "failing_script": "Inputs[0].Lock", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 97960, "status": "PASS" },
+    { "id": "TC03", "suite": "hash_lock_tests", "name": "tc03_hash_lock_missing_witness", "type": "negative", "expected_exit": 6, "actual_exit": 6, "failing_script": "Inputs[0].Lock", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 57497, "status": "PASS" },
+    { "id": "TC04", "suite": "hash_lock_tests", "name": "tc04_hash_lock_empty_preimage", "type": "negative", "expected_exit": 7, "actual_exit": 7, "failing_script": "Inputs[0].Lock", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 65024, "status": "PASS" },
+    { "id": "TC05", "suite": "hash_lock_tests", "name": "tc05_hash_lock_invalid_args_length", "type": "negative", "expected_exit": 5, "actual_exit": 5, "failing_script": "Inputs[0].Lock", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 29728, "status": "PASS" },
+    { "id": "TC06", "suite": "hash_lock_tests", "name": "tc06_hash_lock_malformed_witness", "type": "negative", "expected_exit": 8, "actual_exit": 8, "failing_script": "Inputs[0].Lock", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 58438, "status": "PASS" },
+    { "id": "TC07", "suite": "hash_lock_tests", "name": "tc07_hash_lock_multiple_inputs_same_group", "type": "positive", "expected_exit": 0, "actual_exit": 0, "failing_script": null, "ckb_testtool_tx_cycles": 95866, "ckb_debugger_script_cycles": 95866, "status": "PASS" },
+    { "id": "TC08", "suite": "counter_type_tests", "name": "tc08_counter_valid_initialization", "type": "positive", "expected_exit": 0, "actual_exit": 0, "failing_script": null, "ckb_testtool_tx_cycles": 30640, "ckb_debugger_script_cycles": 28533, "ckb_debugger_opt_cycles": 5566, "status": "PASS" },
+    { "id": "TC09", "suite": "counter_type_tests", "name": "tc09_counter_valid_increment", "type": "positive", "expected_exit": 0, "actual_exit": 0, "failing_script": null, "ckb_testtool_tx_cycles": 38302, "ckb_debugger_script_cycles": 36195, "ckb_debugger_opt_cycles": 7340, "status": "PASS" },
+    { "id": "TC10", "suite": "counter_type_tests", "name": "tc10_counter_invalid_increment_by_2", "type": "negative", "expected_exit": 6, "actual_exit": 6, "failing_script": "Inputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 37005, "ckb_debugger_opt_cycles": 7340, "status": "PASS" },
+    { "id": "TC11", "suite": "counter_type_tests", "name": "tc11_counter_invalid_decrement", "type": "negative", "expected_exit": 6, "actual_exit": 6, "failing_script": "Inputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 36932, "ckb_debugger_opt_cycles": 7340, "status": "PASS" },
+    { "id": "TC12", "suite": "counter_type_tests", "name": "tc12_counter_unchanged_value", "type": "negative", "expected_exit": 6, "actual_exit": 6, "failing_script": "Inputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 37005, "ckb_debugger_opt_cycles": 7340, "status": "PASS" },
+    { "id": "TC13", "suite": "counter_type_tests", "name": "tc13_counter_invalid_initialization_non_zero", "type": "negative", "expected_exit": 7, "actual_exit": 7, "failing_script": "Outputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 28802, "ckb_debugger_opt_cycles": 5570, "status": "PASS" },
+    { "id": "TC14", "suite": "counter_type_tests", "name": "tc14_counter_invalid_data_length", "type": "negative", "expected_exit": 5, "actual_exit": 5, "failing_script": "Outputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 31077, "ckb_debugger_opt_cycles": 7239, "status": "PASS" },
+    { "id": "TC15", "suite": "counter_type_tests", "name": "tc15_counter_destruction_attempt", "type": "negative", "expected_exit": 8, "actual_exit": 8, "failing_script": "Inputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 28839, "ckb_debugger_opt_cycles": 5555, "status": "PASS" },
+    { "id": "TC16", "suite": "counter_type_tests", "name": "tc16_counter_multiple_output_cells", "type": "negative", "expected_exit": 9, "actual_exit": 9, "failing_script": "Inputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 25633, "ckb_debugger_opt_cycles": 5316, "status": "PASS" },
+    { "id": "TC17", "suite": "counter_type_tests", "name": "tc17_counter_arithmetic_overflow", "type": "negative", "expected_exit": 10, "actual_exit": 10, "failing_script": "Inputs[0].Type", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": 34889, "ckb_debugger_opt_cycles": 7335, "status": "PASS" },
+    { "id": "TC18", "suite": "integration_tests", "name": "tc18_combined_hash_lock_and_counter_valid", "type": "positive", "expected_exit": 0, "actual_exit": 0, "failing_script": null, "ckb_testtool_tx_cycles": 132061, "ckb_debugger_script_cycles": null, "status": "PASS" },
+    { "id": "TC19", "suite": "integration_tests", "name": "tc19_combined_wrong_preimage_valid_counter", "type": "negative", "expected_exit": 9, "actual_exit": 9, "failing_script": "Inputs[0].Lock", "ckb_testtool_tx_cycles": null, "ckb_debugger_script_cycles": null, "status": "PASS" },
+    { "id": "TC20", "suite": "integration_tests", "name": "tc20_combined_counter_boundary_max_minus_1_to_max", "type": "positive", "expected_exit": 0, "actual_exit": 0, "failing_script": null, "ckb_testtool_tx_cycles": 135563, "ckb_debugger_script_cycles": null, "status": "PASS" }
+  ]
+}
