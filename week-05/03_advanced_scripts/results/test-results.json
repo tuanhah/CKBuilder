@@ -1,0 +1,28 @@
+{
+  "contract": "ticket-state",
+  "target": "riscv64imac-unknown-none-elf",
+  "binarySizeBytes": 29520,
+  "binarySizeKiB": 28.83,
+  "sha256": "660D1068FF12A8E20FF899F23F4B37E16BB2F3C8A9463AF29117FFDB2A14478D",
+  "ckbTesttoolVersion": "1.1.1",
+  "ckbDebuggerVersion": "1.1.1",
+  "summary": { "total": 10, "passed": 10, "failed": 0 },
+  "debuggerReplay": {
+    "txFile": "results/sample_checkin_tx.json",
+    "script": "input.0.type",
+    "runResult": 0,
+    "singleScriptCycles": 36902
+  },
+  "tests": [
+    { "id": "TS01", "name": "valid_ticket_creation", "expectedExit": 0, "txCycles": 39995, "status": "PASS" },
+    { "id": "TS02", "name": "valid_first_checkin", "expectedExit": 0, "txCycles": 39009, "debuggerScriptCycles": 36902, "status": "PASS" },
+    { "id": "TS03", "name": "reject_duplicate_checkin", "expectedExit": 7, "failingScript": "Inputs[0].Type", "status": "PASS" },
+    { "id": "TS04", "name": "reject_reset_used_to_valid", "expectedExit": 7, "failingScript": "Inputs[0].Type", "status": "PASS" },
+    { "id": "TS05", "name": "reject_invalid_initial_status", "expectedExit": 6, "failingScript": "Outputs[0].Type", "status": "PASS" },
+    { "id": "TS06", "name": "reject_unauthorized_checkin", "expectedExit": 8, "failingScript": "Inputs[0].Type", "status": "PASS" },
+    { "id": "TS07", "name": "reject_malformed_ticket_data", "expectedExit": 5, "failingScript": "Outputs[0].Type", "status": "PASS" },
+    { "id": "TS08", "name": "reject_identity_modification", "expectedExit": 9, "failingScript": "Inputs[0].Type", "status": "PASS" },
+    { "id": "TS09", "name": "reject_missing_bound_spore", "expectedExit": 10, "failingScript": "Inputs[0].Type", "status": "PASS" },
+    { "id": "TS10", "name": "reject_destruction_and_invalid_type_id", "expectedExit": "11 & 12", "status": "PASS" }
+  ]
+}

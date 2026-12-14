@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "01_molecule_tokens/ts/**/*.ts",
+    "02_digital_assets/ts/**/*.ts",
+    "03_advanced_scripts/ts/**/*.ts"
+  ]
+}

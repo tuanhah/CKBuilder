@@ -1,0 +1,17 @@
+[package]
+name = "ticket-state"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ckb-std = { version = "1.1", default-features = false, features = ["allocator", "ckb-types", "dummy-atomic", "type-id"] }
+ticket-molecule = { path = "../../../01_molecule_tokens/rust-molecule" }
+
+[profile.release]
+overflow-checks = true
+debug-assertions = false
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

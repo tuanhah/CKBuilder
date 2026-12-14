@@ -1,0 +1,12 @@
+// Minimal Molecule schema for on-chain Ticket State Cell Data
+// Status values: 0 = Valid, 1 = Used
+
+array Byte32 [byte; 32];
+array Uint64 [byte; 8];
+
+table TicketState {
+    spore_id: Byte32,
+    organizer_lock_hash: Byte32,
+    event_id: Uint64,
+    status: byte,
+}
