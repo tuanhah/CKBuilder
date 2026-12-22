@@ -1,0 +1,39 @@
+{
+  "name": "ckbuilder-week-06",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "ex01:setup": "tsx 01_fiber_topology/ts/setup_topology.ts",
+    "ex01:multihop": "tsx 01_fiber_topology/ts/multihop_demo.ts",
+    "ex02:test": "tsx --test 02_payment_service/tests/paymentService.test.ts",
+    "ex03:inspect": "tsx 03_channel_liquidity/ts/liquidity_inspect.ts",
+    "ex03:experiment": "tsx 03_channel_liquidity/ts/liquidity_experiment.ts",
+    "ex04:test": "tsx --test 04_order_payment/tests/orderPayment.test.ts",
+    "ex05:backend": "tsx 05_fiber_checkout/backend/server.ts",
+    "ex05:frontend": "vite --config 05_fiber_checkout/frontend/vite.config.ts 05_fiber_checkout/frontend",
+    "ex05:build": "tsc --noEmit -p 05_fiber_checkout/frontend/tsconfig.app.json && vite build --config 05_fiber_checkout/frontend/vite.config.ts 05_fiber_checkout/frontend",
+    "test": "tsx --test 02_payment_service/tests/paymentService.test.ts 04_order_payment/tests/orderPayment.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p 05_fiber_checkout/frontend/tsconfig.app.json"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^24.19.2",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  }
+}
