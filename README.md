@@ -12,9 +12,9 @@ Repository tracking my learning progress and development logs for the **[Communi
 | 2 | CCC SDK & dApp Development | Completed |
 | 3 | Fiber Network | Completed |
 | 4 | Rust & CKB Scripts | Completed |
-| 5 | Advanced Scripts & Digital Assets | Planned |
-| 6 | Advanced Fiber Integration | Planned |
-| 7 | Fiber Event Pass — MVP Development | Planned |
+| 5 | Advanced Scripts & Digital Assets | Completed |
+| 6 | Advanced Fiber Integration | Completed |
+| 7 | Fiber Event Pass — MVP Development | Completed |
 | 8 | Fiber Event Pass — Testing & Release | Planned |
 
 ---
@@ -60,37 +60,37 @@ Repository tracking my learning progress and development logs for the **[Communi
 - **Exercise 06:** [On-chain Counter Playground (CKB Testnet)](./week-04/06_counter_playground/)
 - **Evidence:** Rust contracts, `ckb-testtool` suites, Testnet dApp & 34 verification screenshots organised across [`week-04/`](./week-04/)
 
+### 📒 [Week 5 Learning Report](./week-05/report_week_05.md) *(14 December 2026)*
+- **Environment:** Windows, Rust (`1.100.0`, `riscv64imac-unknown-none-elf`), `ckb-std`, `ckb-testtool`, `ckb-debugger`, CCC (`@ckb-ccc/connector-react 2.3.2`, `@ckb-ccc/spore`, `@ckb-ccc/ssri`), React, Vite, CKB Testnet
+- **Exercise 01:** [Molecule & Tokens](./week-05/01_molecule_tokens/) — ticket Molecule schema (Rust & TypeScript compatibility), sUDT & xUDT lifecycle and conservation rules
+- **Exercise 02:** [Digital Assets](./week-05/02_digital_assets/) — Spore Protocol & DOB ownership inspection, transfer, and non-custodial atomic swap demonstration
+- **Exercise 03:** [Advanced Scripts](./week-05/03_advanced_scripts/) — Rust `ticket-state` Type Script (Type ID, `Valid -> Used`, Spore binding, organizer authorization), SSRI inspection, `ckb-testtool` & `ckb-debugger` cycle analysis
+- **Exercise 04:** [Ticket Playground](./week-05/04_ticket_playground/) — minimal black-and-white React + CCC dApp for Testnet ticket minting, inspection, transfer, and check-in
+- **Evidence:** Rust contracts, `ckb-testtool` suites, Testnet dApp, 4 committed Testnet transactions & 9 verification screenshots organised across [`week-05/`](./week-05/)
+- **Further reading:** RGB++, Nervos DAO & iCKB
+
+### 📓 [Week 6 Learning Report](./week-06/report_week_06.md) *(22 December 2026)*
+- **Environment:** Windows, Node.js `v24.14.1`, pnpm `11.5.1`, Fiber Network (`0.10.1`), `ckb-cli 1.12.0`, Express, React, Vite, `node:sqlite`, CKB Testnet
+- **Exercise 01:** [Fiber Network Topology & Multi-hop Routing](./week-06/01_fiber_topology/) — 3-node Testnet topology (`Alice -> Bob -> Charlie`) and live multi-hop payment verification
+- **Exercise 02:** [Payment Service & Reliability](./week-06/02_payment_service/) — reusable Fiber JSON-RPC payment service with idempotency, expiry checks, timeout handling, and reconciliation (8/8 tests)
+- **Exercise 03:** [Channel Liquidity & Routing Fees](./week-06/03_channel_liquidity/) — forward/reverse multi-hop balance tracking, routing fees, and insufficient-liquidity rejection
+- **Exercise 04:** [Order & Payment Integration](./week-06/04_order_payment/) — SQLite-backed order persistence, server-side invoice verification, atomic fulfillment, and restart recovery (6/6 tests)
+- **Exercise 05:** [Fiber Checkout Playground](./week-06/05_fiber_checkout/) — Express + React QR checkout demo verified end-to-end on CKB Testnet
+- **Evidence:** Source code, 14/14 automated tests, live Testnet checkout & 9 verification screenshots organised across [`week-06/`](./week-06/)
+
+### 📔 [Week 7 Learning Report](./week-07/report_week_07.md) *(25 December 2026)*
+- **Environment:** Windows, Node.js `v24.14.1`, pnpm `11.5.1`, Fiber Network (`0.10.1`), `@ckb-ccc/connector-react 2.3.3`, `@ckb-ccc/spore 1.6.19`, Express, React, Vite, `node:sqlite`, UTXO Global Wallet (CKB Testnet)
+- **Exercise 01:** Project Architecture — monorepo setup, 11-table SQLite schema, localhost Express/React stack, CKB Testnet & Fiber 3-node health checks
+- **Exercise 02:** Event Management — Draft/Publish lifecycle, atomic ticket inventory reservation, and expiry release (`EVT-43E6B49B`)
+- **Exercise 03:** Ticket Purchase — multi-hop Fiber checkout (`Alice -> Bob -> Charlie`) with receiver-side settlement verification (`TORD-7CECBAF5`)
+- **Exercise 04:** Digital Ticket Issuance — real CKB Testnet Spore v2 NFT + Week 05 `ticket-state` minting and live Cell ownership verification (`TKT-291C6530`)
+- **Exercise 05:** QR Check-in — short-lived `CkbSecp256k1` wallet-signed check-in challenge and atomic SQLite check-in (`CHK-079DA332`)
+- **Exercise 06:** On-site Payments — Merchant Fiber POS (`MORD-590BC58E`) with separate ticket and merchant revenue tracking
+- **Evidence:** Integrated MVP in [`week-07/`](./week-07/), 18/18 automated tests, committed Testnet mint & Fiber payments, and 13 verification screenshots in [`week-07/screenshots/`](./week-07/screenshots/)
+
 ---
 
 ## Upcoming Weeks
-
-### 📒 Week 5 — Advanced Scripts & Digital Assets *(Planned)*
-- **Exercise 01:** Molecule & Serialization — ticket schema, Rust/TypeScript encoding and decoding
-- **Exercise 02:** sUDT & xUDT Lifecycle — issuance, transfer, split/merge and validation
-- **Exercise 03:** Spore & Digital Tickets — minting, ownership inspection and transfer
-- **Exercise 04:** Ticket Type Script — Type ID and one-time check-in state transitions
-- **Exercise 05:** SSRI & Asset Inspection — script-sourced metadata and method calls
-- **Exercise 06:** Digital Ticket Playground — wallet integration and Testnet check-in demo
-- **Expected output:** Ticket prototype, contract tests and Testnet transaction records. Custom ticket state will remain separate from standard Spore Cells unless compatibility is verified.
-- **Further reading:** RGB++, Nervos DAO and iCKB.
-
-### 📓 Week 6 — Advanced Fiber Integration *(Planned)*
-- **Exercise 01:** Fiber Network Topology — multi-node channels and routing
-- **Exercise 02:** Payment Service — invoice creation, payment status and expiry handling
-- **Exercise 03:** Channel Liquidity — inbound/outbound capacity and routing fees
-- **Exercise 04:** Payment Reliability — timeouts, duplicate requests, retries and reconciliation
-- **Exercise 05:** Order & Payment Integration — link orders to invoices and verify settlement status before fulfilment
-- **Exercise 06:** Fiber Checkout Playground — QR invoice and end-to-end Testnet payment flow
-- **Expected output:** Reusable payment service, checkout demo and integration test results.
-
-### 📔 Week 7 — Fiber Event Pass: MVP Development *(Planned)*
-- **Exercise 01:** Project Architecture — data model, event lifecycle and application setup
-- **Exercise 02:** Event Management — organiser dashboard and ticket availability
-- **Exercise 03:** Ticket Purchase — wallet connection and Fiber checkout
-- **Exercise 04:** Digital Ticket Issuance — ownership verification and payment-to-ticket reconciliation
-- **Exercise 05:** QR Check-in — ticket validation and duplicate check-in prevention
-- **Exercise 06:** On-site Payments — merchant invoices and payment confirmation
-- **Expected output:** Independent MVP covering event creation, ticket purchase, check-in and on-site payments.
 
 ### 📚 Week 8 — Fiber Event Pass: Testing & Release *(Planned)*
 - **Exercise 01:** End-to-End Testing — organiser, attendee and merchant workflows

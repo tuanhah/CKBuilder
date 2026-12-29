@@ -7,6 +7,14 @@
 **/target/
 *.tsbuildinfo
 week-04/06_counter_playground/frontend/public/counter-type.bin
+week-05/04_ticket_playground/public/ticket-state.bin
+week-06/.fiber-week06/
+**/.data/
+**/.pids/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
 
 # Logs, Backups & Temp
 *.log
